@@ -149,7 +149,7 @@ flowchart LR
 
 ### 1. Clone and Install Dependencies
 ```bash
-git clone <your-public-github-repo-url>
+git clone https://github.com/msriram-17/shareplate.git
 cd Shareplate
 npm run install:all
 ```
@@ -267,17 +267,17 @@ npm run build
 
 ## AI Development Experience (Code0)
 
-> **Note:** CodeZero (using OpenRouter free models) was used for initial review and reached the daily free-tier limit (53/50 requests); remaining activities were paused and verified locally.
+> **Note:** Code0 (using OpenRouter free models) was used for initial review and reached the daily free-tier limit (53/50 requests); remaining activities were paused and verified locally.
 
 ### Activity 1 — Understanding Atomic Reservation Logic (`server/src/services/claimService.js`)
-- **Task:** Asked CodeZero to trace `createAtomicClaim()` and `restoreListingServings()` in `server/src/services/claimService.js`.
-- **How CodeZero helped:** Started review before hitting OpenRouter's daily free-tier limit (53 of 50 requests).
+- **Task:** Asked Code0 to trace `createAtomicClaim()` and `restoreListingServings()` in `server/src/services/claimService.js`.
+- **How Code0 helped:** Started review before hitting OpenRouter's daily free-tier limit (53 of 50 requests).
 - **What I independently verified:** Reviewed `claimService.js` and the local server setup (`npm run dev:memory`) directly.
-- **Outcome:** Remaining CodeZero prompts for this activity were paused due to the free-tier cap.
+- **Outcome:** Remaining Code0 prompts for this activity were paused due to the free-tier cap.
 
 ### Activity 2 — Validating Request Schemas & Edge Cases (`server/src/validators/schemas.js`)
 - **Task:** Planned a review of listing date/window rules (`pickupWindowEnd > pickupWindowStart`, `expiresAt >= end`) in `server/src/validators/schemas.js`.
-- **How Code0 helped:** Could not complete this review because OpenRouter's daily free-tier limit (53/50 requests) blocked further CodeZero calls.
+- **How Code0 helped:** Could not complete this review because OpenRouter's daily free-tier limit (53/50 requests) blocked further Code0 calls.
 - **What I independently verified:** Confirmed the project runs locally in in-memory mode (`npm run dev:memory`) and reviewed the repository files manually.
 - **Outcome:** Left schema refinements for a follow-up once AI quota resets.
 
@@ -293,7 +293,6 @@ npm run build
 - **What I independently verified:** Checked the live stats endpoint and Impact view during local testing.
 - **Outcome:** No pipeline changes made; documented as pending verification against a live MongoDB instance.
 
-### Activity 5 — Expanding Automated Test Coverage (`server/tests/api.test.js`)
 ### Activity 5 — Expanding Automated Test Coverage (`server/tests/api.test.js`)
 - **Task:** Planned an extra integration test in `server/tests/api.test.js` (such as expired listing claim rejection or invalid JSON handling).
 - **How Code0 helped:** Paused due to the OpenRouter free-tier quota limit.
